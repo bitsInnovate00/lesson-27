@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>make changes to the rectangle</title>
+    <style>
+        h2 {
+            text-align: center;
+        }
+
+        .rectangle {
+            border: 1px solid black;
+            width: 200px;
+            height: 200px;
+            margin: auto;
+        }
+
+        .button {
+            padding: 20px;
+            width: 200px;
+            margin: auto;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h2> make changes to the rectangle</h2>
+    <div class="rectangle"></div>
+    <div class="buttons">
+        <button onclick="ChangeToCircle()">Make circle</button>
+        <button onclick="HideRect()">Hide</button>
+        <button onclick="ShowRect()">Show</button>
+    </div>
+    <script>
+        let div = document.querySelector(".rectangle");
+        function ChangeToCircle() {
+            div.style.borderRadius = "50%";
+        }
+        function HideRect() {
+            div.style.display = "none";
+        }
+        function ShowRect() {
+            div.style.display = "block";
+        }
+        div.onmouseenter = function () {
+            div.style.background = "red";
+        };
+        div.onmouseleave = function () {
+            div.style.background = "transparent";
+        };
+
+    </script>
+</body>
+
+</html>
